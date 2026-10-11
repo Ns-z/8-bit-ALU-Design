@@ -1,4 +1,4 @@
-Projeniz için GitHub'da kullanabileceğiniz, sade, profesyonel ve kısa bir `README.md` taslağı:
+
 
 ---
 
